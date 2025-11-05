@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/white"
+   >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+        <TextView
+            android:id="@+id/tvQrResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Scanning QR Code..."
+            android:textColor="@color/black"
+            android:layout_marginBottom="16dp"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <ImageView
+            android:id="@+id/imagePreview"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/edittext_bg"
+            android:visibility="gone"
+            android:contentDescription="Asset Image Preview" />
+
+        <Button
+            android:id="@+id/btnCapture"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Capture Photo"
+            android:backgroundTint="@color/black"
+            android:textColor="#ffffff"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone"/>
+
+        <RadioGroup
+            android:id="@+id/rgCondition"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone">
+
+            <RadioButton
+                android:id="@+id/rbGood"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Good"
+                android:textColor="@color/black"/>
+
+            <RadioButton
+                android:id="@+id/rbFair"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fair"
+                android:layout_marginStart="16dp"
+                android:textColor="@color/black"/>
+
+            <RadioButton
+                android:id="@+id/rbPoor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Poor"
+                android:layout_marginStart="16dp"
+                android:textColor="@color/black"/>
+        </RadioGroup>
+
+     <EditText
+            android:id="@+id/etLocation"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter Location"
+            android:background="@color/black"
+            android:padding="10dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone"/>
+
+
+        <EditText
+            android:id="@+id/etNotes"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:hint="Enter Notes"
+            android:background="@color/black"
+            android:padding="10dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"
+            android:gravity="top"
+            android:layout_marginBottom="24dp"
+            android:visibility="gone"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Asset"
+            android:backgroundTint="@color/black"
+            android:textColor="@color/white"
+            android:padding="12dp"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+</ScrollView>
